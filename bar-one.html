@@ -45,6 +45,8 @@
     .bar-intro{background:var(--white);}
     .bar-grid{display:grid;grid-template-columns:1fr 1fr;gap:8rem;align-items:center;}
     .bar-img{height:540px;border-radius:2px;overflow:hidden;}
+    .bar-img.bar-img-sunset{height:auto;aspect-ratio:4/3;}
+    @media(min-width:961px){.bar-img-sunset{grid-column:1;grid-row:1;}.bar-text{grid-column:2;grid-row:1;}}
     .bar-text .sec-body{margin-top:1.5rem;}.bar-text .sec-body+.sec-body{margin-top:1rem;}
     @media(max-width:960px){.bar-grid{grid-template-columns:1fr;gap:4rem;}.bar-img{height:340px;}}
 
@@ -106,15 +108,15 @@
 <section class="bar-intro">
   <div class="container">
     <div class="bar-grid">
-      <div class="bar-text reveal-l">
+      <div class="bar-text reveal-r">
         <span class="overline">The Bar</span>
         <h2 class="sec-title">Overlooking the<br><em>Ionian Sea</em></h2>
         <span class="divider"></span>
         <p class="sec-body">Bar One is the perfect place to unwind with refreshing cocktails and good company. Whether you want to watch the sunset with a glass of something cold, play billiards with friends, or simply relax by the pool — Bar One has you covered.</p>
         <p class="sec-body">Come and enjoy with us. Throughout the season we host live music evenings, traditional Greek dance nights, and fun activities and games for children, creating memorable experiences for guests of all ages.</p>
       </div>
-      <div class="bar-img img-zoom reveal-r">
-        <img src="images/img_1129.jpeg" alt="Bar One Nafsika cocktails" loading="lazy"/>
+      <div class="bar-img bar-img-sunset img-zoom reveal-l">
+        <img src="images/bar-one-ionian-sunset-final.webp" alt="Sunset over the Ionian Sea from the Bar One counter at Nafsika Hotel" width="1448" height="1086" loading="lazy"/>
       </div>
     </div>
   </div>
